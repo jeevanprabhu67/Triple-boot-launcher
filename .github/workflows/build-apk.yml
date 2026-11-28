@@ -2,7 +2,8 @@ name: Build & Release DualBoot OS APK
 
 on:
   push:
-    branches: [ main, master ]
+    tags-ignore:
+      - 'v*'
   workflow_dispatch:
 
 permissions:
@@ -41,10 +42,13 @@ jobs:
         with:
           gradle-version: '9.3.1'
 
+      - name: Run Unit Tests
+        run: gradle :app:testDebugUnitTest --tests "com.example.ExampleUnitTest" --no-daemon
+
       - name: Build Debug APK
         run: gradle :app:assembleDebug --no-daemon
 
-      - name: Rename APK for Release
+      - name: Prepare Release APK
         run: cp app/build/outputs/apk/debug/app-debug.apk DualBootOS-VivoY21A.apk
 
       - name: Upload DualBoot OS APK Artifact
@@ -58,6 +62,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.0.${{ github.run_number }}
+          target_commitish: ${{ github.sha }}
           name: DualBoot OS v1.0.${{ github.run_number }}
           make_latest: true
           generate_release_notes: true
