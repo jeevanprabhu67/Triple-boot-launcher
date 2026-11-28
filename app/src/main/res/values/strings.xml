@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">DualBoot OS</string>
+    <string name="boot_header_tag">BOOTLOADER INTERFACE // ARM64 LOW-RAM</string>
+    <string name="boot_title">Select Operating Environment</string>
+    <string name="boot_subtitle">Tuned for Helio P22 / 3GB RAM devices (Vivo Y21A) with minimal memory overhead.</string>
+    <string name="boot_android_title">Android OS (17 UI)</string>
+    <string name="boot_android_desc">Android 17 Material Expressive launcher with all your existing apps, quick settings tiles, and RAM monitor.</string>
+    <string name="boot_linux_title">Alpine Linux + VNC</string>
+    <string name="boot_linux_desc">Built-in RFB VNC viewer, Openbox + TigerVNC distro installer, and safe Chromium login.</string>
+    <string name="set_default_launcher">Set as Default Launcher</string>
+    <string name="default_launcher_active">Active Default Launcher</string>
+    <string name="launcher_search_hint">Search installed apps or packages…</string>
+    <string name="vnc_connect">Connect VNC</string>
+    <string name="vnc_disconnect">Disconnect</string>
+    <string name="vnc_low_ram_mode">16-bit RGB565 Smooth Mode</string>
+    <string name="safe_chromium_title">Safe Chromium Login</string>
+</resources>

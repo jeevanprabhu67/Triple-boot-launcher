@@ -1,0 +1,6 @@
+{
+  "name": "DualBoot OS",
+  "description": "Lightweight Dual-Boot Launcher, built-in RFB VNC Viewer, and Alpine Linux + Chromium setup tuned for low-RAM devices like Vivo Y21A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
